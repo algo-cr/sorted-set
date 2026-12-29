@@ -1,0 +1,16 @@
+name: sorted-set
+version: 1.0.0
+authors:
+  - Stephen Belanger
+
+description: |
+  Zero-dependency, pure-Crystal Redis-style sorted set backed by a compact
+  order-statistic skip list and hash table for O(1) score lookups and O(log N)
+  insert, remove, rank, and index/score range queries.
+
+homepage: https://github.com/algo-cr/sorted-set
+repository: https://github.com/algo-cr/sorted-set
+documentation: https://algo-cr.github.io/sorted-set
+
+crystal: '>= 1.22.0'
+license: MIT
